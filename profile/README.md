@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="../images/Horizontal, dark.png" alt="CodeItThru banner" width="100%">
+  <img src="../images/Banner_dark.png" alt="CodeItThru banner" width="100%">
 </p>
 
 <br>
